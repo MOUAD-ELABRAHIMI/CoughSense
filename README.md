@@ -113,6 +113,16 @@ The Streamlit web application (`app.py`) provides four main interactive views:
 > [!TIP]
 > **Want to see the live UI?** Run `streamlit run app.py` and open `http://localhost:8501` in your browser.
 
+![CoughSense Application — View 1](screenshots/screencapture-localhost-8501-2026-12-19-12_57_14.jpg)
+
+![CoughSense Application — View 2](screenshots/screencapture-localhost-8501-2026-12-19-12_57_33.jpg)
+
+![CoughSense Application — View 3](screenshots/screencapture-localhost-8501-2026-12-19-12_57_50.jpg)
+
+![CoughSense Application — View 4](screenshots/screencapture-localhost-8501-2026-12-19-12_58_16.jpg)
+
+![CoughSense Application — View 5](screenshots/screencapture-localhost-8501-2026-12-19-12_59_12.jpg)
+
 ---
 
 ## 4. Project Structure
